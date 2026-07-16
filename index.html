@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Academy | Premier Academic Mentorship</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="navbar container">
+            <a href="#home" class="logo" aria-label="Ultimate Academy Home">
+                <img src="img.png"alt="Ultimate Academy Logo"class="logo-img">
+                Ultimate<span>Academy</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#courses" class="nav-link">Programs</a>
+                <a href="#about" class="nav-link">Why Ultimate</a>
+                <a href="#contact" class="nav-link nav-btn">Enroll Now</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-grid container">
+                <div class="hero-text-content">
+                    <span class="hero-badge">Admissions Open 2026-2027</span>
+                    <h1>Shape Your Academic Destiny With Expert Mentorship</h1>
+                    <p>We blend structured academic learning with strategic test preparation frameworks to turn student potential into top university realities.</p>
+                    <div class="hero-actions">
+                        <a href="#courses" class="btn btn-primary">Explore Programs</a>
+                        <a href="#about" class="btn btn-secondary">Learn Our Methodology</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filtering Section -->
+        <section id="courses" class="programs-section container">
+            <div class="section-header">
+                <span class="sub-title">Educational Pathways</span>
+                <h2>Our Academic Programs</h2>
+                <p>Select a track to filter targeted career roadmaps.</p>
+            </div>
+            
+            <!-- Enterprise-Grade Filter Interface -->
+            <div class="filter-wrapper">
+                <div class="filter-controls" role="tablist" aria-label="Course program filters">
+                    <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All Courses</button>
+                    <button class="filter-tab" role="tab" aria-selected="false" data-filter="science"> Sciences</button>
+                    <button class="filter-tab" role="tab" aria-selected="false" data-filter="commerce">Commerce </button>
+                    <button class="filter-tab" role="tab" aria-selected="false" data-filter="competitive">Competitive Exams</button>
+                </div>
+            </div>
+
+            <!-- Dynamic Course Grid System -->
+            <div class="matrix-grid" id="courseGrid">
+                <article class="matrix-card" data-category="science">
+                    <div class="card-tag tag-science">Science</div>
+                    <h3>Advanced Physics</h3>
+                    <p>Deep-dive conceptual frameworks exploring mechanics, electromagnetic fields, and analytical matrix vectors.</p>
+                    <div class="card-footer"><span class="action-text">View Syllabus</span></div>
+                </article>
+
+                <article class="matrix-card" data-category="science">
+                    <div class="card-tag tag-science">Science</div>
+                    <h3> Analytical Chemistry</h3>
+                    <p>Master complex molecular reaction mechanisms, stereochemistry principles, and structural lab synthesis logic.</p>
+                    <div class="card-footer"><span class="action-text">View Syllabus</span></div>
+                </article>
+
+                <article class="matrix-card" data-category="commerce">
+                    <div class="card-tag tag-commerce">Commerce</div>
+                    <h3>Corporate Accountancy & Asset Valuation</h3>
+                    <p>Comprehensive training covering corporate dynamic spreadsheets, ledger tracking, and regulatory fiscal accounting.</p>
+                    <div class="card-footer"><span class="action-text">View Syllabus</span></div>
+                </article>
+
+                <article class="matrix-card" data-category="commerce">
+                    <div class="card-tag tag-commerce">Commerce</div>
+                    <h3>Macroeconomics & Market Dynamics</h3>
+                    <p>Analytical examination of global financial instruments, monetary policies, and econometric indices tracking.</p>
+                    <div class="card-footer"><span class="action-text">View Syllabus</span></div>
+                </article>
+
+                <article class="matrix-card" data-category="competitive">
+                    <div class="card-tag tag-comp">Competitive</div>
+                    <h3>IIT-JEE & NEET Bootcamp</h3>
+                    <p>High-intensity analytics engine training with daily mock evaluations coached exclusively by top national rankers.</p>
+                    <div class="card-footer"><span class="action-text">View Syllabus</span></div>
+                </article>
+
+                <article class="matrix-card" data-category="competitive">
+                    <div class="card-tag tag-comp">Competitive</div>
+                    <h3>GRE / GMAT Quantitative Frameworks</h3>
+                    <p>Advanced heuristics, computational data parsing, and logical critical reasoning strategies for maximum scoring pacing.</p>
+                    <div class="card-footer"><span class="action-text">View Syllabus</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Institutional Trust Signals Section -->
+        <section id="about" class="trust-section">
+            <div class="container">
+                <div class="trust-layout">
+                    <div class="trust-header">
+                        <span class="sub-title">The Ultimate Advantage</span>
+                        <h2>Progressive for High-Performance Academic Success</h2>
+                        <p>We decouple standard traditional rote learning to foster critical analytical capabilities across all student verticals.</p>
+                    </div>
+                    <div class="metrics-grid">
+                        <div class="metric-block">
+                            <div class="metric-num">94%</div>
+                            <h4>Elite University Placements</h4>
+                            <p>Graduates accepted into leading Ivy League, STEM, and Tier-1 medical universities globally.</p>
+                        </div>
+                        <div class="metric-block">
+                            <div class="metric-num">1-on-1</div>
+                            <h4>Dedicated Personal Advisory</h4>
+                            <p>Every student receives hyper-focused customized feedback sessions weekly to resolve core conceptual blindspots.</p>
+                        </div>
+                        <div class="metric-block">
+                            <div class="metric-num">Continuous</div>
+                            <h4>Algorithmic Progress Matrix</h4>
+                            <p>Real-time online data dashboards keeping tracking records of individual metrics open to parent monitors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Secure Admissions/Contact Intake -->
+        <section id="contact" class="intake-section container">
+            <div class="intake-card-layout">
+                <div class="intake-info">
+                    <h2>Initiate Your Journey Today</h2>
+                    <p>Schedule a diagnostic academic intake evaluation. Speak with an expert curriculum specialist to map out an optimized preparation strategy.</p>
+                    <div class="contact-meta">
+                        <p><strong>Admissions Line:</strong> advisory@ultimate.edu</p>
+                        <p><strong>Corporate Office:</strong> Level 4, Academic Plaza, Metro Zone, Nagpur</p>
+                    </div>
+                </div>
+                <div class="intake-form-wrapper">
+                    <form id="secureIntakeForm" novalidate>
+                        <div class="field-row">
+                            <div class="field-group">
+                                <label for="studentName">Legal Full Name</label>
+                                <input type="text" id="studentName" autocomplete="name" placeholder="E.g., Ishika Rawlani">
+                                <span class="validation-message" id="nameValidationError" aria-live="polite"></span>
+                            </div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field-group">
+                                <label for="studentPhone">Direct Secure Contact Mobile Number</label>
+                                <input type="tel" id="studentPhone" autocomplete="tel" placeholder="10-digit primary phone">
+                                <span class="validation-message" id="phoneValidationError" aria-live="polite"></span>
+                            </div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field-group">
+                                <label for="studentEmail">Primary Institutional Email Address</label>
+                                <input type="email" id="studentEmail" autocomplete="email" placeholder="name@gmail.com">
+                                <span class="validation-message" id="emailValidationError" aria-live="polite"></span>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Request Secure Evaluation</button>
+                        <div class="system-success-banner" id="formSubmissionSuccessBanner" role="alert">
+                            <strong>Intake Authorized:</strong> Your application window is locked. An academic director will call your mobile within one business day.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Base Footer -->
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Ultimate Academy Institutional Trust. All academic rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Framework</a>
+                <a href="#">Terms of Enrollment</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="node.js"></script>
+</body>
+</html>
